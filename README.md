@@ -47,8 +47,8 @@ sales pipelines, lead management, and automated workflows.
 
 ## 🤝 Let's Connect
 
-- LinkedIn: [Add your LinkedIn URL]
-- Email: [Add your professional email]
+- LinkedIn: (https://www.linkedin.com/in/maira-mehboob-50a570245/)]
+- Email: [mairacreatives25@gmail.com]
 
 ---
 *Building practical solutions through project management and automation.*
