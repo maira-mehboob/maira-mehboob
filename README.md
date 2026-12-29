@@ -47,7 +47,7 @@ sales pipelines, lead management, and automated workflows.
 
 ## 🤝 Let's Connect
 
-- LinkedIn: (https://www.linkedin.com/in/maira-mehboob-50a570245/)]
+- LinkedIn: (https://www.linkedin.com/in/maira-mehboob-50a570245/)
 - Email: [mairacreatives25@gmail.com]
 
 ---
